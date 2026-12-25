@@ -14,6 +14,7 @@ Network engineer from Indonesia with 8+ years in ISP operations, FTTH, and NOC w
  
 ## Roadmap
 Linux & Git → Containers & CI/CD → IaC & network automation → Observability & SRE → Kubernetes → Cloud
+[ROADMAP.md](https://github.com/roffyvaldy/roffyvaldy/blob/main/ROADMAP_PUBLIC.md)
  
 ## Find me
 [LinkedIn](https://linkedin.com/in/roffyrivaldy) · [Medium](https://roffyvaldy.medium.com)
