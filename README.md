@@ -1,5 +1,22 @@
-## Hi there 👋
+Hi, I’m Roffy 👋
 
+Network engineer from Indonesia with 8+ years in ISP operations, FTTH, and NOC work. Now learning my way into DevOps, SRE, and cloud engineering.
+
+What I work with
+Networking: BGP, OSPF, MikroTik, GPON/FTTH
+Monitoring: LibreNMS, Akvorado, Cacti, Oxidized, Proxmox
+Learning now: Linux, Bash, Python, Git
+Projects
+noc-scripts: ping checker in Python
+log-analyzer: count ERROR/WARNING in logs, with JSON output
+linux-lab: scheduled server health check and Linux practice notes
+Roadmap
+
+Linux & Git → Containers & CI/CD → IaC & network automation → Observability & SRE → Kubernetes → Cloud
+
+Find me
+
+LinkedIn · Medium
 <!--
 **roffyvaldy/roffyvaldy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
